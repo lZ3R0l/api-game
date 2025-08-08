@@ -14,7 +14,7 @@ const Api = () => {
     setResult("");
     setData(null);
     setGuessed(false);
-    setGuess(""); // Clear the guess input when Predict is clicked
+    setGuess("");
     try {
       const res = await fetch(`https://api.nationalize.io?name=${name}`);
       const json = await res.json();
